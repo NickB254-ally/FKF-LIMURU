@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FKF Limuru Sub-Branch</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- Header -->
+    <header class="bg-green-800 text-white p-5 shadow-lg fixed w-full z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold">FKF Limuru Sub-Branch</h1>
+            <nav class="space-x-4 hidden md:block">
+                <a href="#home" class="hover:underline">Home</a>
+                <a href="#about" class="hover:underline">About</a>
+                <a href="#leadership" class="hover:underline">Leadership</a>
+                <a href="#teams" class="hover:underline">Teams</a>
+                <a href="#fixtures" class="hover:underline">Fixtures</a>
+                <a href="#gallery" class="hover:underline">Gallery</a>
+                <a href="#contact" class="hover:underline">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Background Image -->
+    <section id="home" class="h-screen bg-cover bg-center flex items-center justify-center text-white" 
+        style="background-image: url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2');">
+        <div class="bg-black bg-opacity-60 p-10 rounded-xl text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">Developing Football in Limuru</h2>
+            <p class="text-lg">Official Website of FKF Limuru Sub-Branch</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container mx-auto py-20 px-6">
+        <h2 class="text-3xl font-bold text-green-800 mb-6">About Us</h2>
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+            <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a" class="rounded-xl shadow-lg" alt="Football action">
+            <p class="text-gray-700 leading-relaxed">
+                FKF Limuru Sub-Branch is committed to promoting grassroots football, nurturing talent,
+                organizing competitive leagues, and ensuring fair play across Limuru and surrounding areas.
+                We work closely with clubs, referees, coaches, and the community to strengthen football structures.
+            </p>
+        </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section id="leadership" class="bg-white py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-green-800 mb-10 text-center">Our Leadership</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center bg-gray-100 p-6 rounded-xl shadow">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" class="w-32 h-32 mx-auto rounded-full mb-4" alt="Chairman">
+                    <h3 class="font-bold text-xl">Branch Chairman</h3>
+                    <p class="text-gray-600">Oversees all branch activities and strategic direction.</p>
+                </div>
+                <div class="text-center bg-gray-100 p-6 rounded-xl shadow">
+                    <img src="https://randomuser.me/api/portraits/men/44.jpg" class="w-32 h-32 mx-auto rounded-full mb-4" alt="Secretary">
+                    <h3 class="font-bold text-xl">Branch Secretary</h3>
+                    <p class="text-gray-600">Handles administration and communication.</p>
+                </div>
+                <div class="text-center bg-gray-100 p-6 rounded-xl shadow">
+                    <img src="https://randomuser.me/api/portraits/women/65.jpg" class="w-32 h-32 mx-auto rounded-full mb-4" alt="Treasurer">
+                    <h3 class="font-bold text-xl">Branch Treasurer</h3>
+                    <p class="text-gray-600">Manages financial operations and reporting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teams Section -->
+    <section id="teams" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-green-800 mb-8">Registered Teams</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="font-bold text-xl">Kabuku Sundowns FC</h3>
+                    <p class="text-gray-600">Division One</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="font-bold text-xl">Limuru Youth FC</h3>
+                    <p class="text-gray-600">Division Two</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="font-bold text-xl">St. Paul Academy</h3>
+                    <p class="text-gray-600">Youth League</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fixtures Section -->
+    <section id="fixtures" class="container mx-auto py-20 px-6">
+        <h2 class="text-3xl font-bold text-green-800 mb-6">Upcoming Fixtures</h2>
+        <table class="min-w-full bg-white shadow rounded-lg overflow-hidden">
+            <thead class="bg-green-800 text-white">
+                <tr>
+                    <th class="py-3 px-4">Date</th>
+                    <th class="py-3 px-4">Match</th>
+                    <th class="py-3 px-4">Venue</th>
+                </tr>
+            </thead>
+            <tbody class="text-gray-700">
+                <tr class="border-b">
+                    <td class="py-3 px-4">20 Feb 2026</td>
+                    <td class="py-3 px-4">Kabuku Sundowns vs Limuru Youth</td>
+                    <td class="py-3 px-4">Limuru Stadium</td>
+                </tr>
+                <tr>
+                    <td class="py-3 px-4">27 Feb 2026</td>
+                    <td class="py-3 px-4">St. Paul Academy vs Kabuku Sundowns</td>
+                    <td class="py-3 px-4">St. Paul Grounds</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="bg-white py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-green-800 mb-10 text-center">Match Gallery</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2" class="rounded-xl shadow" alt="Match 1">
+                <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6" class="rounded-xl shadow" alt="Match 2">
+                <img src="https://images.unsplash.com/photo-1494173853739-c21f58b16055" class="rounded-xl shadow" alt="Match 3">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-green-800 mb-6">Contact Us</h2>
+            <form class="grid gap-4 max-w-lg">
+                <input type="text" placeholder="Your Name" class="p-3 border rounded">
+                <input type="email" placeholder="Your Email" class="p-3 border rounded">
+                <textarea placeholder="Your Message" class="p-3 border rounded"></textarea>
+                <button class="bg-green-800 text-white p-3 rounded hover:bg-green-900">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-green-900 text-white text-center p-6">
+        <p>&copy; 2026 FKF Limuru Sub-Branch. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
